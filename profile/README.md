@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../assets/banner.png" alt="Restofy — Masadan mutfağa, her şey tek platformda." width="100%" />
+  <img src="../assets/restofy-banner.png" alt="Restofy — Masadan mutfağa, her şey tek platformda." width="100%" />
   <br />
   <h3>Restoran yönetiminde yeni nesil dijital deneyim.</h3>
   <p>Türkiye'deki restoranlar için geliştirilen QR tabanlı restoran yönetim platformu.</p>
