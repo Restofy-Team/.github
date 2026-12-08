@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="170" viewBox="0 0 224 170">
+  <title>Mutfakta ve salonda — Hazırlık → Servis</title>
+  <rect x="0.5" y="0.5" width="223" height="169" rx="8" fill="#F6F4EF" stroke="#BFC6C6"/>
+  <g fill="none" stroke="#203740" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M27 32h81 M40 32v45l6-3 6 3 6-3 6 3 6-3 6 3 6-3 6 3V32 M49 45h29m-29 10h20"/><path d="M117 73h79m-72-5a32 32 0 0 1 64 0z M150 36a6 6 0 0 1 12 0"/></g>
+  <path d="M16 98h192" stroke="#CAD0CD"/><path d="M16 98h26" stroke="#C95300" stroke-width="3"/>
+  <g fill="#101E27" font-family="Segoe UI, Arial, sans-serif">
+    <text x="16" y="128" font-size="20" font-weight="700">Mutfakta ve salonda</text>
+    <text x="16" y="152" font-size="14">Hazırlık → Servis</text>
+  </g>
+</svg>

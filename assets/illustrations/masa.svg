@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="170" viewBox="0 0 224 170">
+  <title>Masada — QR okutma → Menü → Sipariş</title>
+  <rect x="0.5" y="0.5" width="223" height="169" rx="8" fill="#F6F4EF" stroke="#BFC6C6"/>
+  <g fill="none" stroke="#203740" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M31 82l15-52h42l12 52z M88 30l18 52h-7"/><path d="M51 40h9v9h-9z M66 40h9v9h-9z M48 56h9v9h-9z M64 56h5v6h7v5"/><path d="M129 29h44l6 7v45h-50z M139 43h28m-28 11h19m-19 11h24"/></g>
+  <path d="M16 98h192" stroke="#CAD0CD"/><path d="M16 98h26" stroke="#C95300" stroke-width="3"/>
+  <g fill="#101E27" font-family="Segoe UI, Arial, sans-serif">
+    <text x="16" y="128" font-size="20" font-weight="700">Masada</text>
+    <text x="16" y="152" font-size="14">QR okutma → Menü → Sipariş</text>
+  </g>
+</svg>

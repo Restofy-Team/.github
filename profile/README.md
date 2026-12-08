@@ -1,62 +1,53 @@
-<div align="center">
-  <img src="../assets/restofy-banner.png" alt="Restofy — Masadan mutfağa, her şey tek platformda." width="100%" />
-  <br />
-  <h3>Restoran yönetiminde yeni nesil dijital deneyim.</h3>
-  <p>Türkiye'deki restoranlar için geliştirilen QR tabanlı restoran yönetim platformu.</p>
-  <img src="https://img.shields.io/badge/Durum-Geliştirme%20Aşamasında-F97316?style=flat-square" alt="Geliştirme aşamasında" />
-  <img src="https://img.shields.io/badge/Türkiye'de-Geliştiriliyor-101E27?style=flat-square" alt="Türkiye'de geliştiriliyor" />
-</div>
+![Restofy logosu ve yemek salonundaki bir masadan mutfağa uzanan servis rotası](https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/banners/restofy.png)
 
----
+# Masadan mutfağa, her şey tek platformda.
 
-## Restofy Hakkında
+Restofy, Türkiye’deki restoranlar için QR tabanlı bir restoran yönetim platformu geliştiriyor. Amacımız, misafirin masada verdiği siparişi mutfaktaki hazırlıktan hesabın kapanışına kadar izlenebilir kılmak.
 
-Restofy, restoranların müşteri deneyimini ve günlük operasyonlarını tek bir platformda bir araya getirmek amacıyla geliştirilen bir restoran yönetim sistemidir.
+## Bir siparişin yolculuğu
 
-Misafirlerin masalarındaki QR kod üzerinden menüye ulaşabildiği, sipariş verebildiği ve ödeme süreçlerini takip edebildiği; restoran ekiplerinin ise mutfak, servis ve yönetim operasyonlarını koordineli biçimde yürütebildiği bütünleşik bir deneyim sunmayı hedefliyoruz.
+Misafir siparişini değiştirdiğinde mutfaktaki fiş de güncel kalmalı. Restofy’da misafirin, mutfağın ve servis ekibinin aynı siparişi takip edebileceği bir deneyim tasarlıyoruz.
 
-## Platform Kapsamı
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/illustrations/masa.svg" alt="Masada — QR okutma → Menü → Sipariş" width="224">
+  <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/illustrations/servis.svg" alt="Mutfakta ve salonda — Hazırlık → Servis" width="224">
+  <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/illustrations/hesap.svg" alt="Hesap kapanırken — Ödeme → Değerlendirme" width="224">
+</p>
 
-| Çözüm | Hedeflenen deneyim |
-| :--- | :--- |
-| **QR Menü** | Masaya özel QR kodlar, dijital menüler, ürün ve kategori yönetimi. |
-| **Dijital Sipariş** | Ürün özelleştirme, sepet oluşturma ve sipariş durumu takibi. |
-| **Mutfak Yönetimi** | Sipariş kuyruğu, hazırlık süreçleri, ürün erişilebilirliği ve fire takibi. |
-| **Garson ve Masa Yönetimi** | Garson çağrıları, servis süreçleri, masa oturumları ve hesap istekleri. |
-| **Ödeme Yönetimi** | Restoranda ödeme ve planlanan çevrim içi ödeme süreçleri. |
-| **Yönetim ve Raporlama** | Restoran ayarları, satış ve operasyon raporları, müşteri değerlendirmeleri. |
+## Restofy ekosistemi
 
-## Teknoloji Altyapımız
+Platform **aktif geliştirme aşamasında**. Aşağıdaki kapsam, restoranın bir servis boyunca yanıt aradığı sorulara göre şekilleniyor.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <br />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&amp;logo=flyway&amp;logoColor=white" alt="Flyway" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&amp;logo=sonarqube&amp;logoColor=white" alt="SonarQube" />
-</div>
+| Restorandaki soru | Hedeflenen kapsam |
+| --- | --- |
+| **Misafir ne seçti?** | QR menü ve dijital sipariş ile masadaki seçimin mutfağa iletilmesi. |
+| **Hangi masa açık?** | Masa ve oturum yönetimiyle her siparişin masanın açık hesabına bağlanması. |
+| **Hangi tabak hazır?** | Mutfakta hazırlık sırasının takibi ve garsona servis bildirimi gönderilmesi. |
+| **Ziyaret nasıl bitti?** | Ödemenin takibi, hesabın kapanışı ve misafirin ziyareti değerlendirmesi. |
+| **Servis nasıl geçti?** | Yönetim panelinde satış analizi, servis raporları ve müşteri değerlendirmeleri. |
 
-Mikroservis mimarisi, modern web teknolojileri, otomatik testler ve sürdürülebilir yazılım geliştirme ilkeleri üzerine kurulu bir altyapı ile ilerliyoruz.
+## Mühendislik kültürü
+
+**Servis sırasında kullanımı tasarlıyoruz.** Mutfakta siparişe uzaktan bakan aşçıyla masada tek elle işlem yapan garsonun ihtiyaçları farklı. Ekrandaki bilgi sırasını ve işlem adımlarını bu koşullara göre ele alıyoruz.
+
+**Değişiklikleri birlikte gözden geçiriyoruz.** Kod incelemelerinde okunabilirliği, veri güvenliğini ve bir hatanın misafire nasıl yansıyacağını tartışıyoruz. Otomatik testlerde sipariş ve hesap akışlarına öncelik veriyoruz.
+
+**Büyümeyi hesaba katıyoruz.** Menü, sipariş ve servis arasındaki sorumlulukları belirgin tutmayı, yoğun saatlerdeki yükü ölçerek mimariyi geliştirmeyi hedefliyoruz. Ekipten gelen geri bildirimleri bir sonraki iyileştirmeye taşıyoruz.
+
+### Teknoloji ekosistemi
+
+| Çalışma alanı | Teknolojiler |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/icons/arayuz.svg" alt="Tarayıcı penceresi" width="24" height="24"> Arayüz | Next.js, React, TypeScript |
+| <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/icons/uygulama.svg" alt="Kod simgesi" width="24" height="24"> Uygulama | Java, Spring Boot, Maven |
+| <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/icons/veri.svg" alt="Veritabanı simgesi" width="24" height="24"> Veri | PostgreSQL, Flyway |
+| <img src="https://raw.githubusercontent.com/Restofy-Team/.github/main/assets/icons/teslim.svg" alt="İş akışı simgesi" width="24" height="24"> Teslim ve kalite | Docker, GitHub Actions, SonarQube |
 
 ## Vizyonumuz
 
-Türkiye'deki restoranların dijitalleşme sürecini kolaylaştırmak, çalışanların operasyonel yükünü azaltmak ve misafirlere daha hızlı, anlaşılır ve erişilebilir bir restoran deneyimi sunmak istiyoruz.
-
-Geliştirme sürecimizde güvenlik, veri gizliliği, kullanım kolaylığı ve yazılım kalitesini önceliklendiriyoruz.
-
-## Geliştirme Durumu
-
-Restofy aktif geliştirme aşamasındadır. Platform kapsamındaki özellikler aşamalı olarak geliştirilmektedir; yukarıdaki kapsam, tüm özelliklerin kullanıma hazır olduğu anlamına gelmez. Ana proje kaynak kodları ekip içi özel repository'de yönetilmektedir.
+Türkiye’deki restoranların dijital araçları kendi servis düzenlerine uyarlayabilmesini istiyoruz. Uzun vadeli hedefimiz, işletmecinin günün işleyişini görebildiği, ekibin kolayca öğrenebildiği ve misafirin kendi hızında kullanabildiği güvenilir bir platform geliştirmek.
 
 ---
 
-<div align="center">
-  <strong>Restofy</strong><br />
-  Masadan mutfağa, her şey tek platformda.<br /><br />
-  🇹🇷 Türkiye'de geliştiriliyor.<br />
-  <sub>© 2026 Restofy</sub>
-</div>
+**[Restofy](https://github.com/Restofy-Team)** · Türkiye’de geliştiriliyor.<br>
+© 2026 Restofy · Aktif geliştirme aşamasında.
